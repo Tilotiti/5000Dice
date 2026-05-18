@@ -1,0 +1,89 @@
+{
+  "app": {
+    "name": "5000"
+  },
+  "home": {
+    "newGame": "New game",
+    "resumeGame": "Resume game",
+    "history": "History",
+    "tagline": "Count the points, not the minutes."
+  },
+  "setup": {
+    "title": "New game",
+    "players": "Players",
+    "addPlayer": "Add player",
+    "playerNamePlaceholder": "Player name",
+    "remove": "Remove",
+    "targetScore": "Target score",
+    "customTarget": "Custom",
+    "start": "Start game",
+    "errorMinPlayers": "At least 2 players are required.",
+    "errorEmptyName": "Every player needs a name.",
+    "errorDuplicateName": "Names must be unique.",
+    "errorTargetMultiple": "Target must be a multiple of 50.",
+    "dragHint": "Long-press to reorder",
+    "rules": "Rules",
+    "allowNegativeScores": "Allow negative scores",
+    "allowNegativeScoresHint": "If disabled, the -1500 penalty won't drop a score below 0.",
+    "entryScore": "Entry score",
+    "entryScoreHint": "Minimum single-turn score required to start. Lower scores aren't counted (and aren't fails either).",
+    "errorEntryMultiple": "Entry score must be a multiple of 50."
+  },
+  "game": {
+    "currentTurn": "Turn",
+    "score": "Score",
+    "remaining": "Left",
+    "fails": "Fails",
+    "notEntered": "Not in yet ({{score}} min.)",
+    "validate": "Validate",
+    "pass": "Pass",
+    "fail": "Fail",
+    "undo": "Undo",
+    "pointsToAdd": "+",
+    "clear": "C",
+    "edit": "Edit",
+    "exit": "Quit",
+    "exitConfirmTitle": "Quit the game?",
+    "exitConfirmMessage": "The current game will be discarded.",
+    "exitConfirmKeep": "Keep game",
+    "exitConfirmDiscard": "Discard",
+    "penalty": "Penalty -1500",
+    "winShort": "Win!"
+  },
+  "edit": {
+    "title": "Edit game",
+    "save": "Save",
+    "cancel": "Cancel",
+    "playerHasPlayed": "This player has already played and cannot be removed."
+  },
+  "end": {
+    "winner": "{{name}} wins!",
+    "kicker": "VICTORY",
+    "finalScores": "Final scores",
+    "playAgain": "Play again with same players",
+    "newGame": "New game",
+    "home": "Home"
+  },
+  "history": {
+    "title": "History",
+    "empty": "No finished games yet.",
+    "winnerLabel": "Winner",
+    "playersLabel": "Players",
+    "deleteAll": "Clear history",
+    "deleteAllConfirm": "Delete all finished games?",
+    "delete": "Delete",
+    "rounds": "Rounds"
+  },
+  "update": {
+    "available": "New version available",
+    "downloading": "Downloading…",
+    "ready": "Ready to install",
+    "restart": "Restart"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

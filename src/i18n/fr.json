@@ -1,0 +1,89 @@
+{
+  "app": {
+    "name": "5000"
+  },
+  "home": {
+    "newGame": "Nouvelle partie",
+    "resumeGame": "Reprendre la partie",
+    "history": "Historique",
+    "tagline": "Compte les points, pas les minutes."
+  },
+  "setup": {
+    "title": "Nouvelle partie",
+    "players": "Joueurs",
+    "addPlayer": "Ajouter un joueur",
+    "playerNamePlaceholder": "Nom du joueur",
+    "remove": "Supprimer",
+    "targetScore": "Score à atteindre",
+    "customTarget": "Personnalisé",
+    "start": "Lancer la partie",
+    "errorMinPlayers": "Il faut au moins 2 joueurs.",
+    "errorEmptyName": "Tous les joueurs doivent avoir un nom.",
+    "errorDuplicateName": "Les noms doivent être uniques.",
+    "errorTargetMultiple": "Le score doit être un multiple de 50.",
+    "dragHint": "Maintiens pour réordonner",
+    "rules": "Règles",
+    "allowNegativeScores": "Autoriser les scores négatifs",
+    "allowNegativeScoresHint": "Si désactivé, la pénalité -1500 ne fera pas tomber le score sous 0.",
+    "entryScore": "Score d'entrée",
+    "entryScoreHint": "Score minimum à faire en un coup pour démarrer. Les coups inférieurs ne sont pas comptés (ni considérés comme un échec).",
+    "errorEntryMultiple": "Le score d'entrée doit être un multiple de 50."
+  },
+  "game": {
+    "currentTurn": "Au tour de",
+    "score": "Score",
+    "remaining": "Reste",
+    "fails": "Échecs",
+    "notEntered": "Pas encore entré ({{score}} min.)",
+    "validate": "Valider",
+    "pass": "Passer",
+    "fail": "Échec",
+    "undo": "Annuler",
+    "pointsToAdd": "+",
+    "clear": "C",
+    "edit": "Modifier",
+    "exit": "Quitter",
+    "exitConfirmTitle": "Quitter la partie ?",
+    "exitConfirmMessage": "La partie en cours sera abandonnée.",
+    "exitConfirmKeep": "Garder la partie",
+    "exitConfirmDiscard": "Abandonner",
+    "penalty": "Pénalité -1500",
+    "winShort": "Gagné !"
+  },
+  "edit": {
+    "title": "Modifier la partie",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "playerHasPlayed": "Ce joueur a déjà joué, suppression impossible."
+  },
+  "end": {
+    "winner": "{{name}} a gagné !",
+    "kicker": "VICTOIRE",
+    "finalScores": "Scores finaux",
+    "playAgain": "Rejouer avec les mêmes joueurs",
+    "newGame": "Nouvelle partie",
+    "home": "Accueil"
+  },
+  "history": {
+    "title": "Historique",
+    "empty": "Aucune partie terminée pour l'instant.",
+    "winnerLabel": "Gagnant",
+    "playersLabel": "Joueurs",
+    "deleteAll": "Vider l'historique",
+    "deleteAllConfirm": "Supprimer toutes les parties terminées ?",
+    "delete": "Supprimer",
+    "rounds": "Manches"
+  },
+  "update": {
+    "available": "Nouvelle version disponible",
+    "downloading": "Téléchargement…",
+    "ready": "Prête à être installée",
+    "restart": "Redémarrer"
+  },
+  "common": {
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "yes": "Oui",
+    "no": "Non"
+  }
+}
