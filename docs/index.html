@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5000 — Dice Scorekeeper · Support</title>
+<meta name="description" content="Help and support for 5000 — Dice Scorekeeper, the dice scorekeeping app for iPhone and iPad. Contact, FAQ and privacy.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Set the language before first paint. Without JS both languages stay visible.
+  (function () {
+    var fr = (navigator.language || 'en').toLowerCase().indexOf('fr') === 0;
+    document.documentElement.className = fr ? 'lang-fr' : 'lang-en';
+    document.documentElement.lang = fr ? 'fr' : 'en';
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.langs button').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.lang === (fr ? 'fr' : 'en')));
+      });
+    });
+  })();
+</script>
+</head>
+<body>
+
+<header class="masthead">
+  <a class="brand" href="./">
+    <img src="icon.png" alt="" width="36" height="36">
+    <span>5000</span>
+  </a>
+  <div class="langs" role="group" aria-label="Language / Langue">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="fr">FR</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="eyebrow" lang="en">Support</p>
+    <p class="eyebrow" lang="fr">Assistance</p>
+    <h1 class="wordmark">5000</h1>
+    <p class="tagline" lang="en">Count the points, not the minutes.</p>
+    <p class="tagline" lang="fr">Compte les points, pas les minutes.</p>
+    <p class="lede" lang="en">
+      A scorekeeper for the dice game 5000, on iPhone and iPad. This page is where
+      you get help, ask a question or report a problem.
+    </p>
+    <p class="lede" lang="fr">
+      Un compteur de points pour le jeu de dés 5000, sur iPhone et iPad. Cette page
+      sert à obtenir de l'aide, poser une question ou signaler un problème.
+    </p>
+    <a class="cta" href="mailto:thibault@henry.pro?subject=5000%20%E2%80%94%20Support">
+      <span lang="en">Email support</span>
+      <span lang="fr">Écrire au support</span>
+    </a>
+  </section>
+
+  <section id="contact">
+    <div class="marker"><span class="die die-1"><i></i></span></div>
+    <div class="body">
+      <h2 lang="en">Contact</h2>
+      <h2 lang="fr">Contact</h2>
+
+      <p lang="en">
+        Write to <a href="mailto:thibault@henry.pro">thibault@henry.pro</a>. The app
+        is made by one person, so replies usually take a few days. Every message is
+        read.
+      </p>
+      <p lang="fr">
+        Écris à <a href="mailto:thibault@henry.pro">thibault@henry.pro</a>.
+        L'application est faite par une seule personne, les réponses prennent donc
+        généralement quelques jours. Chaque message est lu.
+      </p>
+
+      <div class="panel">
+        <h3 lang="en">Include this in a bug report</h3>
+        <h3 lang="fr">À inclure dans un signalement de bug</h3>
+        <ul lang="en">
+          <li>Your device (for example iPhone 15, iPad Air 11")</li>
+          <li>Your iOS or iPadOS version</li>
+          <li>The app version, shown on the App Store page</li>
+          <li>What you did, and what happened instead</li>
+        </ul>
+        <ul lang="fr">
+          <li>Ton appareil (par exemple iPhone 15, iPad Air 11")</li>
+          <li>Ta version d'iOS ou d'iPadOS</li>
+          <li>La version de l'app, indiquée sur sa page App Store</li>
+          <li>Ce que tu as fait, et ce qui s'est passé à la place</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="marker"><span class="die die-2"><i></i><i></i></span></div>
+    <div class="body">
+      <h2 lang="en">Questions</h2>
+      <h2 lang="fr">Questions</h2>
+
+      <details>
+        <summary>
+          <span lang="en">Do I need an account or an internet connection?</span>
+          <span lang="fr">Faut-il un compte ou une connexion internet ?</span>
+        </summary>
+        <p lang="en">
+          No. There is no account and no sign-in. Games are kept on your device and
+          the app works fully offline.
+        </p>
+        <p lang="fr">
+          Non. Il n'y a ni compte ni connexion. Les parties sont conservées sur ton
+          appareil et l'app fonctionne entièrement hors ligne.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">Where are my games stored?</span>
+          <span lang="fr">Où sont enregistrées mes parties ?</span>
+        </summary>
+        <p lang="en">
+          On the device only. Nothing is uploaded. Deleting the app deletes the
+          current game and the history with it, and that cannot be undone.
+        </p>
+        <p lang="fr">
+          Uniquement sur l'appareil. Rien n'est envoyé ailleurs. Supprimer l'app
+          efface la partie en cours et l'historique, sans possibilité de retour.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">What is the entry score?</span>
+          <span lang="fr">C'est quoi le score d'entrée ?</span>
+        </summary>
+        <p lang="en">
+          The minimum you must score in a single turn before you get on the board.
+          It defaults to 600 and you can change it when you create a game. Turns
+          below it are not counted — and they do not count as a fail either.
+        </p>
+        <p lang="fr">
+          Le minimum à faire en un seul coup pour démarrer. Il est à 600 par défaut
+          et se règle à la création de la partie. Les coups inférieurs ne sont pas
+          comptés — et ne comptent pas non plus comme un échec.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">What happens after three fails in a row?</span>
+          <span lang="fr">Que se passe-t-il après trois échecs d'affilée ?</span>
+        </summary>
+        <p lang="en">
+          The player takes a 1500-point penalty and the counter resets. If you turn
+          off negative scores when creating the game, the penalty stops at 0 instead
+          of going below.
+        </p>
+        <p lang="fr">
+          Le joueur prend une pénalité de 1500 points et le compteur repart à zéro.
+          Si tu désactives les scores négatifs à la création de la partie, la
+          pénalité s'arrête à 0 au lieu de descendre en dessous.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">Why must scores be multiples of 50?</span>
+          <span lang="fr">Pourquoi les scores sont-ils des multiples de 50 ?</span>
+        </summary>
+        <p lang="en">
+          Because that is how the game scores. The pad adds 50, 100, 500 and 1000 at
+          a time, up to 5000 in a single turn.
+        </p>
+        <p lang="fr">
+          Parce que le jeu se compte ainsi. Le pavé ajoute 50, 100, 500 et 1000 à la
+          fois, jusqu'à 5000 en un seul coup.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">I tapped the wrong score. Can I undo?</span>
+          <span lang="fr">Je me suis trompé de score. Puis-je annuler ?</span>
+        </summary>
+        <p lang="en">
+          Yes. The undo button clears what you are currently typing, and once that is
+          empty it takes back the last recorded turn.
+        </p>
+        <p lang="fr">
+          Oui. Le bouton d'annulation efface d'abord ce que tu es en train de saisir,
+          puis, une fois vide, reprend le dernier coup enregistré.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">Can I add or rename a player mid-game?</span>
+          <span lang="fr">Puis-je ajouter ou renommer un joueur en cours de partie ?</span>
+        </summary>
+        <p lang="en">
+          Yes, from the menu in the top right of the game screen. You can also change
+          the target and the rules there. A player who has already played a turn
+          cannot be removed.
+        </p>
+        <p lang="fr">
+          Oui, depuis le menu en haut à droite de l'écran de partie. Tu peux aussi y
+          changer l'objectif et les règles. Un joueur ayant déjà joué un tour ne peut
+          pas être retiré.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          <span lang="en">Which target scores can I play to?</span>
+          <span lang="fr">Quels objectifs puis-je viser ?</span>
+        </summary>
+        <p lang="en">
+          3000, 5000 or 10000 in one tap, or any multiple of 50 you type yourself.
+        </p>
+        <p lang="fr">
+          3000, 5000 ou 10000 en un geste, ou n'importe quel multiple de 50 saisi à
+          la main.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="marker"><span class="die die-3"><i></i><i></i><i></i></span></div>
+    <div class="body">
+      <h2 lang="en">Privacy</h2>
+      <h2 lang="fr">Confidentialité</h2>
+      <p lang="en">
+        The app collects nothing about you. No account, no analytics, no advertising,
+        no third-party tracking. Your games stay on your device.
+      </p>
+      <p lang="fr">
+        L'app ne collecte rien sur toi. Aucun compte, aucune analyse d'audience,
+        aucune publicité, aucun traceur tiers. Tes parties restent sur ton appareil.
+      </p>
+      <p>
+        <a class="link-out" href="privacy.html">
+          <span lang="en">Read the full privacy policy</span>
+          <span lang="fr">Lire la politique de confidentialité</span>
+        </a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p class="foot-name">5000 — Dice Scorekeeper</p>
+  <nav>
+    <a href="mailto:thibault@henry.pro">thibault@henry.pro</a>
+    <a href="privacy.html"><span lang="en">Privacy</span><span lang="fr">Confidentialité</span></a>
+    <a href="https://www.henry.pro">henry.pro</a>
+  </nav>
+  <p class="foot-legal">© Thibault Henry</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.langs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.dataset.lang;
+      document.documentElement.className = 'lang-' + l;
+      document.documentElement.lang = l;
+      document.querySelectorAll('.langs button').forEach(function (o) {
+        o.setAttribute('aria-pressed', String(o === b));
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
